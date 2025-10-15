@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello, World and CS 211!\n");
+    printf("Happy Wednesday!/n")
+    return 0;
+}
